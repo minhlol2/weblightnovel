@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoàn Thành - ANIME LIGHT NOVEL</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header Styles */
+        .header {
+            text-align: center;
+            padding: 40px 0;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(15px);
+            border-radius: 25px;
+            margin-bottom: 40px;
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .page-title {
+            font-size: 3rem;
+            font-weight: 900;
+            color: #2C3E50;
+            text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.6);
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from {
+                text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.6), 0 0 20px rgba(44, 62, 80, 0.4);
+            }
+            to {
+                text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.6), 0 0 30px rgba(44, 62, 80, 0.7);
+            }
+        }
+
+        .page-subtitle {
+            font-size: 1.3rem;
+            color: #34495E;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .back-btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            margin-top: 20px;
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+        }
+
+        .back-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+        }
+
+        /* Content Grid */
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        .novel-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .novel-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #667eea, #764ba2, #f093fb);
+        }
+
+        .novel-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .novel-title {
+            font-size: 1.4rem;
+            color: #2C3E50;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .novel-author {
+            color: #7F8C8D;
+            font-style: italic;
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+
+        .novel-description {
+            color: #555;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .novel-stats {
+            display: flex;
+            justify-content: space-between;
+            color: #95A5A6;
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .completed-badge {
+            background: linear-gradient(135deg, #27ae60, #2ecc71);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+            display: inline-block;
+        }
+
+        .read-btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            text-decoration: none;
+            border-radius: 20px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            margin-top: 15px;
+        }
+
+        .read-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: rgba(44, 62, 80, 0.2);
+            border-radius: 20px;
+            color: #2C3E50;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .page-title {
+                font-size: 2.5rem;
+                letter-spacing: 2px;
+            }
+            
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .page-title {
+                font-size: 2rem;
+                letter-spacing: 1px;
+            }
+            
+            .container {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="page-title">HOÀN THÀNH</h1>
+            <p class="page-subtitle">Những Truyện Light Novel Đã Kết Thúc</p>
+            <a href="index.html" class="back-btn">← Quay Lại Trang Chủ</a>
+        </header>
+
+        <!-- Completed Novels Grid -->
+        <div class="content-grid">
+            <div class="novel-card">
+                <div class="completed-badge">✅ HOÀN THÀNH</div>
+                <h3 class="novel-title">Spice and Wolf</h3>
+                <p class="novel-author">Tác giả: Isuna Hasekura</p>
+                <p class="novel-description">
+                    Lawrence, một thương nhân, gặp Holo - một nữ thần sói. Cùng nhau, họ du hành qua các vùng đất 
+                    để tìm quê hương của Holo, vừa kinh doanh vừa đối mặt với những thử thách trên đường đi. 
+                    Một câu chuyện tình yêu đẹp đẽ và đầy cảm xúc.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 24 tập</span>
+                    <span>⭐ 4.8/5</span>
+                    <span>👁️ 1.2M lượt xem</span>
+                    <span>🏆 Giải thưởng</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <div class="completed-badge">✅ HOÀN THÀNH</div>
+                <h3 class="novel-title">Toradora!</h3>
+                <p class="novel-author">Tác giả: Yuyuko Takemiya</p>
+                <p class="novel-description">
+                    Ryuuji Takasu và Taiga Aisaka - hai học sinh trung học với tính cách hoàn toàn khác biệt. 
+                    Họ quyết định giúp nhau theo đuổi người mình thích, nhưng dần dần phát hiện ra tình cảm 
+                    thực sự của mình. Một câu chuyện tình yêu học đường đầy cảm động.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 10 tập</span>
+                    <span>⭐ 4.7/5</span>
+                    <span>👁️ 980K lượt xem</span>
+                    <span>🏆 Kinh điển</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <div class="completed-badge">✅ HOÀN THÀNH</div>
+                <h3 class="novel-title">The Melancholy of Haruhi Suzumiya</h3>
+                <p class="novel-author">Tác giả: Nagaru Tanigawa</p>
+                <p class="novel-description">
+                    Haruhi Suzumiya, một cô gái có khả năng thay đổi thực tại mà không biết. Kyon, người kể chuyện, 
+                    phải giữ bí mật này và tham gia vào câu lạc bộ SOS Brigade để ngăn Haruhi phá hủy thế giới.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 11 tập</span>
+                    <span>⭐ 4.6/5</span>
+                    <span>👁️ 850K lượt xem</span>
+                    <span>🏆 Hiện tượng</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <div class="completed-badge">✅ HOÀN THÀNH</div>
+                <h3 class="novel-title">Full Metal Panic!</h3>
+                <p class="novel-author">Tác giả: Shouji Gatou</p>
+                <p class="novel-description">
+                    Sousuke Sagara, một lính đặc nhiệm, được giao nhiệm vụ bảo vệ Kaname Chidori - một học sinh 
+                    có khả năng đặc biệt. Anh phải hòa nhập vào cuộc sống học đường trong khi bảo vệ cô khỏi 
+                    những mối đe dọa nguy hiểm.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 12 tập</span>
+                    <span>⭐ 4.5/5</span>
+                    <span>👁️ 720K lượt xem</span>
+                    <span>🏆 Mecha</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <div class="completed-badge">✅ HOÀN THÀNH</div>
+                <h3 class="novel-title">The Devil is a Part-Timer!</h3>
+                <p class="novel-author">Tác giả: Satoshi Wagahara</p>
+                <p class="novel-description">
+                    Maou Satan, vua của thế giới Ente Isla, bị đánh bại và phải chạy trốn đến Tokyo. 
+                    Để sinh tồn, anh phải làm việc tại một cửa hàng thức ăn nhanh và đối mặt với những thử thách mới 
+                    trong cuộc sống hiện đại.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 21 tập</span>
+                    <span>⭐ 4.4/5</span>
+                    <span>👁️ 680K lượt xem</span>
+                    <span>🏆 Hài hước</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <div class="completed-badge">✅ HOÀN THÀNH</div>
+                <h3 class="novel-title">Accel World</h3>
+                <p class="novel-author">Tác giả: Reki Kawahara</p>
+                <p class="novel-description">
+                    Haruyuki Arita, một học sinh bị bắt nạt, được cài đặt Brain Burst - một game thực tế ảo. 
+                    Anh phải chiến đấu để bảo vệ những người mình yêu thương và khám phá bí mật của 
+                    thế giới Accelerated World.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 26 tập</span>
+                    <span>⭐ 4.3/5</span>
+                    <span>👁️ 650K lượt xem</span>
+                    <span>🏆 VR Game</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <div class="completed-badge">✅ HOÀN THÀNH</div>
+                <h3 class="novel-title">Gosick</h3>
+                <p class="novel-author">Tác giả: Kazuki Sakuraba</p>
+                <p class="novel-description">
+                    Victorique de Blois, một thiếu nữ thông minh bị giam cầm trong thư viện, và Kazuya Kujo, 
+                    một học sinh Nhật Bản. Họ cùng nhau giải quyết những vụ án bí ẩn trong bối cảnh 
+                    châu Âu những năm 1920.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 9 tập</span>
+                    <span>⭐ 4.2/5</span>
+                    <span>👁️ 580K lượt xem</span>
+                    <span>🏆 Mystery</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <div class="completed-badge">✅ HOÀN THÀNH</div>
+                <h3 class="novel-title">Baccano!</h3>
+                <p class="novel-author">Tác giả: Ryohgo Narita</p>
+                <p class="novel-description">
+                    Một câu chuyện phức tạp về bất tử, ma túy, và những kẻ tội phạm trong bối cảnh nước Mỹ 
+                    những năm 1930. Nhiều nhân vật với những câu chuyện đan xen nhau tạo nên một tác phẩm 
+                    độc đáo và đầy bất ngờ.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 22 tập</span>
+                    <span>⭐ 4.1/5</span>
+                    <span>👁️ 520K lượt xem</span>
+                    <span>🏆 Độc đáo</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <div class="completed-badge">✅ HOÀN THÀNH</div>
+                <h3 class="novel-title">Durarara!!</h3>
+                <p class="novel-author">Tác giả: Ryohgo Narita</p>
+                <p class="novel-description">
+                    Câu chuyện về những con người sống ở Ikebukuro, Tokyo. Từ những kẻ tội phạm đến những 
+                    người bình thường, tất cả đều có những bí mật và mối liên kết phức tạp với nhau.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 13 tập</span>
+                    <span>⭐ 4.0/5</span>
+                    <span>👁️ 480K lượt xem</span>
+                    <span>🏆 Urban</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <div class="completed-badge">✅ HOÀN THÀNH</div>
+                <h3 class="novel-title">Kino's Journey</h3>
+                <p class="novel-author">Tác giả: Keiichi Sigsawa</p>
+                <p class="novel-description">
+                    Kino, một du khách trẻ tuổi, cùng với xe máy biết nói Hermes, du hành qua các quốc gia 
+                    khác nhau. Mỗi nơi họ đến đều có những câu chuyện và bài học sâu sắc về con người và xã hội.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 20 tập</span>
+                    <span>⭐ 4.0/5</span>
+                    <span>👁️ 450K lượt xem</span>
+                    <span>🏆 Triết học</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <div class="completed-badge">✅ HOÀN THÀNH</div>
+                <h3 class="novel-title">Boogiepop</h3>
+                <p class="novel-author">Tác giả: Kouhei Kadono</p>
+                <p class="novel-description">
+                    Boogiepop, một thực thể bí ẩn xuất hiện để bảo vệ thế giới khỏi những mối đe dọa siêu nhiên. 
+                    Câu chuyện được kể từ nhiều góc nhìn khác nhau, tạo nên một bức tranh phức tạp về 
+                    thế giới hiện đại.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 21 tập</span>
+                    <span>⭐ 3.9/5</span>
+                    <span>👁️ 420K lượt xem</span>
+                    <span>🏆 Psychological</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <div class="completed-badge">✅ HOÀN THÀNH</div>
+                <h3 class="novel-title">Crest of the Stars</h3>
+                <p class="novel-author">Tác giả: Hiroyuki Morioka</p>
+                <p class="novel-description">
+                    Jinto Lin, một hoàng tử bị mất nước, và Lafiel, một nữ quý tộc của đế quốc Abh. 
+                    Họ cùng nhau du hành trong không gian và đối mặt với những thử thách của chiến tranh 
+                    và chính trị liên hành tinh.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 6 tập</span>
+                    <span>⭐ 3.8/5</span>
+                    <span>👁️ 380K lượt xem</span>
+                    <span>🏆 Space Opera</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2024 TRANG WEB TRUYỆN LIGHT NOVEL. Tất cả quyền được bảo lưu.</p>
+            <p>Website được thiết kế với ❤️ cho cộng đồng yêu thích light novel</p>
+        </footer>
+    </div>
+</body>
+</html> 

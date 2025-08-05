@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Isekai - Light Novel</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #00CED1 0%, #20B2AA 50%, #48CAE4 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            padding: 40px 0;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            margin-bottom: 40px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+
+        .main-title {
+            font-size: 3rem;
+            font-weight: 900;
+            color: #FFFFFF;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #E0FFFF;
+            font-weight: 500;
+        }
+
+        .back-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: linear-gradient(135deg, #00CED1, #20B2AA);
+            color: white;
+            text-decoration: none;
+            border-radius: 20px;
+            font-weight: 600;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .back-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 206, 209, 0.4);
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .novel-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .novel-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #00CED1, #20B2AA);
+        }
+
+        .novel-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .novel-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #008B8B;
+            margin-bottom: 10px;
+        }
+
+        .novel-author {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+
+        .novel-description {
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .novel-stats {
+            display: flex;
+            justify-content: space-between;
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        .read-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: linear-gradient(135deg, #00CED1, #20B2AA);
+            color: white;
+            text-decoration: none;
+            border-radius: 20px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            margin-top: 15px;
+        }
+
+        .read-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 206, 209, 0.4);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: rgba(0, 206, 209, 0.2);
+            border-radius: 20px;
+            color: #E0FFFF;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="main-title">🌍 ANIME ISEKAI</h1>
+            <p class="subtitle">Những cuộc phiêu lưu sang thế giới khác</p>
+            <a href="index.html" class="back-btn">← Quay Lại Trang Chủ</a>
+        </header>
+
+        <div class="content-grid">
+            <div class="novel-card">
+                <h3 class="novel-title">Overlord</h3>
+                <p class="novel-author">Tác giả: Kugane Maruyama</p>
+                <p class="novel-description">
+                    Momonga bị mắc kẹt trong thế giới game với vai trò là Overlord của Nazarick. 
+                    Anh phải thích nghi với thế giới mới và bảo vệ vương quốc của mình.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 16 tập</span>
+                    <span>⭐ 4.9/5</span>
+                    <span>👁️ 2.3M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">That Time I Got Reincarnated as a Slime</h3>
+                <p class="novel-author">Tác giả: Fuse</p>
+                <p class="novel-description">
+                    Satoru Mikami chết và được tái sinh thành một slime với khả năng hấp thụ và sao chép 
+                    kỹ năng, bắt đầu xây dựng vương quốc của riêng mình.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 20 tập</span>
+                    <span>⭐ 4.8/5</span>
+                    <span>👁️ 2.1M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Re:Zero</h3>
+                <p class="novel-author">Tác giả: Tappei Nagatsuki</p>
+                <p class="novel-description">
+                    Subaru Natsuki được đưa đến một thế giới fantasy và có khả năng quay ngược thời gian 
+                    khi chết, phải sử dụng khả năng này để cứu những người mình yêu thương.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 30 tập</span>
+                    <span>⭐ 4.7/5</span>
+                    <span>👁️ 1.9M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Konosuba</h3>
+                <p class="novel-author">Tác giả: Natsume Akatsuki</p>
+                <p class="novel-description">
+                    Kazuma Satou chết một cách đáng thương và được đưa đến thế giới fantasy với một nữ thần 
+                    kém cỏi, bắt đầu cuộc phiêu lưu hài hước và đầy thử thách.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 17 tập</span>
+                    <span>⭐ 4.6/5</span>
+                    <span>👁️ 1.7M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">No Game No Life</h3>
+                <p class="novel-author">Tác giả: Yuu Kamiya</p>
+                <p class="novel-description">
+                    Hai anh em game thủ thiên tài được đưa đến thế giới nơi mọi xung đột được giải quyết 
+                    bằng game, sử dụng trí thông minh để thống trị thế giới.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 12 tập</span>
+                    <span>⭐ 4.5/5</span>
+                    <span>👁️ 1.5M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">The Rising of the Shield Hero</h3>
+                <p class="novel-author">Tác giả: Aneko Yusagi</p>
+                <p class="novel-description">
+                    Naofumi Iwatani được triệu hồi làm một trong bốn anh hùng, nhưng bị phản bội và 
+                    phải tự mình trở nên mạnh mẽ để bảo vệ thế giới.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 22 tập</span>
+                    <span>⭐ 4.4/5</span>
+                    <span>👁️ 1.3M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Log Horizon</h3>
+                <p class="novel-author">Tác giả: Mamare Touno</p>
+                <p class="novel-description">
+                    Shiroe và 30,000 người chơi bị mắc kẹt trong game Elder Tale. 
+                    Họ phải học cách sống trong thế giới mới và tìm cách trở về.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 11 tập</span>
+                    <span>⭐ 4.3/5</span>
+                    <span>👁️ 1.1M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Grimgar of Fantasy and Ash</h3>
+                <p class="novel-author">Tác giả: Ao Jūmonji</p>
+                <p class="novel-description">
+                    Một nhóm người thức dậy trong thế giới fantasy mà không nhớ gì về quá khứ. 
+                    Họ phải học cách sống sót và trở thành những chiến binh.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 18 tập</span>
+                    <span>⭐ 4.2/5</span>
+                    <span>👁️ 980K lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">So I'm a Spider, So What?</h3>
+                <p class="novel-author">Tác giả: Okina Baba</p>
+                <p class="novel-description">
+                    Một học sinh được tái sinh thành một con nhện trong mê cung. 
+                    Cô phải chiến đấu để tồn tại và leo lên đỉnh của thế giới.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 16 tập</span>
+                    <span>⭐ 4.1/5</span>
+                    <span>👁️ 850K lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Kumo Desu ga, Nani ka?</h3>
+                <p class="novel-author">Tác giả: Okina Baba</p>
+                <p class="novel-description">
+                    Một cô gái được tái sinh thành nhện và phải sống sót trong mê cung. 
+                    Cô phát triển kỹ năng và sức mạnh để vượt qua mọi thử thách.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 14 tập</span>
+                    <span>⭐ 4.0/5</span>
+                    <span>👁️ 720K lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>&copy; 2024 ANIME LIGHT NOVEL. Tất cả quyền được bảo lưu.</p>
+            <p>Thể loại: Anime Isekai - Cuộc phiêu lưu sang thế giới khác</p>
+        </footer>
+    </div>
+</body>
+</html> 

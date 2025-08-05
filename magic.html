@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Phép Thuật - Light Novel</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #FFD700 0%, #FFA500 50%, #8B4513 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            padding: 40px 0;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            margin-bottom: 40px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+
+        .main-title {
+            font-size: 3rem;
+            font-weight: 900;
+            color: #FFFFFF;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #FFF8DC;
+            font-weight: 500;
+        }
+
+        .back-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: linear-gradient(135deg, #FFD700, #FFA500);
+            color: white;
+            text-decoration: none;
+            border-radius: 20px;
+            font-weight: 600;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .back-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 215, 0, 0.4);
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .novel-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .novel-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #FFD700, #FFA500);
+        }
+
+        .novel-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .novel-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #B8860B;
+            margin-bottom: 10px;
+        }
+
+        .novel-author {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+
+        .novel-description {
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .novel-stats {
+            display: flex;
+            justify-content: space-between;
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        .read-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: linear-gradient(135deg, #FFD700, #FFA500);
+            color: white;
+            text-decoration: none;
+            border-radius: 20px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            margin-top: 15px;
+        }
+
+        .read-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 215, 0, 0.4);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: rgba(255, 215, 0, 0.2);
+            border-radius: 20px;
+            color: #FFF8DC;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="main-title">✨ ANIME PHÉP THUẬT</h1>
+            <p class="subtitle">Những câu chuyện về phép thuật và thế giới kỳ ảo</p>
+            <a href="index.html" class="back-btn">← Quay Lại Trang Chủ</a>
+        </header>
+
+        <div class="content-grid">
+            <div class="novel-card">
+                <h3 class="novel-title">Fairy Tail</h3>
+                <p class="novel-author">Tác giả: Hiro Mashima</p>
+                <p class="novel-description">
+                    Natsu Dragneel và Happy tìm kiếm cha nuôi Igneel. 
+                    Họ gia nhập guild Fairy Tail và tham gia nhiều nhiệm vụ phép thuật.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 63 tập</span>
+                    <span>⭐ 4.9/5</span>
+                    <span>👁️ 2.8M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Black Clover</h3>
+                <p class="novel-author">Tác giả: Yūki Tabata</p>
+                <p class="novel-description">
+                    Asta sinh ra không có ma thuật nhưng vẫn mơ ước trở thành Ma Pháp Đế. 
+                    Anh sử dụng thanh kiếm chống ma thuật để chiến đấu.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 35 tập</span>
+                    <span>⭐ 4.8/5</span>
+                    <span>👁️ 2.1M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">The Seven Deadly Sins</h3>
+                <p class="novel-author">Tác giả: Nakaba Suzuki</p>
+                <p class="novel-description">
+                    Meliodas và Elizabeth tìm kiếm các thành viên của Seven Deadly Sins 
+                    để giải cứu vương quốc khỏi Holy Knights phản bội.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 41 tập</span>
+                    <span>⭐ 4.7/5</span>
+                    <span>👁️ 1.9M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Magi: The Labyrinth of Magic</h3>
+                <p class="novel-author">Tác giả: Shinobu Ohtaka</p>
+                <p class="novel-description">
+                    Aladdin khám phá thế giới phép thuật với Djinn Ugo. 
+                    Anh gặp Alibaba và cùng nhau khám phá các Dungeon bí ẩn.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 37 tập</span>
+                    <span>⭐ 4.6/5</span>
+                    <span>👁️ 1.7M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Rave Master</h3>
+                <p class="novel-author">Tác giả: Hiro Mashima</p>
+                <p class="novel-description">
+                    Haru Glory tìm kiếm các Rave Stones để ngăn chặn Shadow Stones 
+                    và cứu thế giới khỏi thảm họa.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 35 tập</span>
+                    <span>⭐ 4.5/5</span>
+                    <span>👁️ 1.4M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Fire Force</h3>
+                <p class="novel-author">Tác giả: Atsushi Ōkubo</p>
+                <p class="novel-description">
+                    Shinra Kusakabe gia nhập Fire Force để điều tra cái chết của gia đình. 
+                    Anh có khả năng tạo lửa từ chân và chiến đấu chống Infernals.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 34 tập</span>
+                    <span>⭐ 4.4/5</span>
+                    <span>👁️ 1.2M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Blue Exorcist</h3>
+                <p class="novel-author">Tác giả: Kazue Kato</p>
+                <p class="novel-description">
+                    Rin Okumura phát hiện mình là con trai của Satan. 
+                    Anh gia nhập True Cross Academy để trở thành Exorcist.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 27 tập</span>
+                    <span>⭐ 4.3/5</span>
+                    <span>👁️ 1.1M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Noragami</h3>
+                <p class="novel-author">Tác giả: Adachitoka</p>
+                <p class="novel-description">
+                    Yato - một vị thần nhỏ bé gặp Hiyori Iki và Yukine. 
+                    Họ cùng nhau thực hiện các nhiệm vụ và phát triển tình bạn.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 25 tập</span>
+                    <span>⭐ 4.2/5</span>
+                    <span>👁️ 980K lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">The Ancient Magus' Bride</h3>
+                <p class="novel-author">Tác giả: Kore Yamazaki</p>
+                <p class="novel-description">
+                    Chise Hatori được mua bởi Elias Ainsworth - một pháp sư cổ đại. 
+                    Cô học phép thuật và khám phá thế giới kỳ ảo.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 18 tập</span>
+                    <span>⭐ 4.1/5</span>
+                    <span>👁️ 850K lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Little Witch Academia</h3>
+                <p class="novel-author">Tác giả: Yoh Yoshinari</p>
+                <p class="novel-description">
+                    Atsuko Kagari mơ ước trở thành phù thủy như Shiny Chariot. 
+                    Cô nhập học tại Luna Nova Magical Academy và học phép thuật.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 3 tập</span>
+                    <span>⭐ 4.0/5</span>
+                    <span>👁️ 720K lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>&copy; 2024 ANIME LIGHT NOVEL. Tất cả quyền được bảo lưu.</p>
+            <p>Thể loại: Anime Phép Thuật - Thế giới phép thuật kỳ ảo</p>
+        </footer>
+    </div>
+</body>
+</html> 

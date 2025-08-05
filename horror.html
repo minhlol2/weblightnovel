@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Kinh Dị - Light Novel</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #8B0000 0%, #DC143C 50%, #FF0000 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            padding: 40px 0;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            margin-bottom: 40px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+
+        .main-title {
+            font-size: 3rem;
+            font-weight: 900;
+            color: #FFFFFF;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #FFE4E1;
+            font-weight: 500;
+        }
+
+        .back-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: linear-gradient(135deg, #8B0000, #DC143C);
+            color: white;
+            text-decoration: none;
+            border-radius: 20px;
+            font-weight: 600;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .back-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(139, 0, 0, 0.4);
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .novel-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .novel-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #8B0000, #DC143C);
+        }
+
+        .novel-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .novel-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #8B0000;
+            margin-bottom: 10px;
+        }
+
+        .novel-author {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+
+        .novel-description {
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .novel-stats {
+            display: flex;
+            justify-content: space-between;
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        .read-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: linear-gradient(135deg, #8B0000, #DC143C);
+            color: white;
+            text-decoration: none;
+            border-radius: 20px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            margin-top: 15px;
+        }
+
+        .read-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(139, 0, 0, 0.4);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: rgba(139, 0, 0, 0.2);
+            border-radius: 20px;
+            color: #FFE4E1;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="main-title">👹 ANIME KINH DỊ</h1>
+            <p class="subtitle">Những câu chuyện rùng rợn và đáng sợ</p>
+            <a href="index.html" class="back-btn">← Quay Lại Trang Chủ</a>
+        </header>
+
+        <div class="content-grid">
+            <div class="novel-card">
+                <h3 class="novel-title">The Promised Neverland</h3>
+                <p class="novel-author">Tác giả: Kaiu Shirai</p>
+                <p class="novel-description">
+                    Emma và các bạn phát hiện sự thật về Grace Field House. 
+                    Họ phải trốn thoát khỏi nơi nuôi dưỡng quỷ dữ.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 20 tập</span>
+                    <span>⭐ 4.9/5</span>
+                    <span>👁️ 2.1M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Tokyo Ghoul</h3>
+                <p class="novel-author">Tác giả: Sui Ishida</p>
+                <p class="novel-description">
+                    Kaneki Ken trở thành half-ghoul sau khi bị tấn công. 
+                    Anh phải học cách sống với bản năng ăn thịt người.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 14 tập</span>
+                    <span>⭐ 4.8/5</span>
+                    <span>👁️ 1.9M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Another</h3>
+                <p class="novel-author">Tác giả: Yukito Ayatsuji</p>
+                <p class="novel-description">
+                    Koichi Sakakibara chuyển đến trường mới và gặp Mei Misaki. 
+                    Anh phát hiện bí mật về lớp học và lời nguyền chết chóc.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 4 tập</span>
+                    <span>⭐ 4.7/5</span>
+                    <span>👁️ 1.6M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Higurashi When They Cry</h3>
+                <p class="novel-author">Tác giả: Ryukishi07</p>
+                <p class="novel-description">
+                    Keiichi Maebara chuyển đến làng Hinamizawa. 
+                    Anh phát hiện bí mật đáng sợ về lễ hội và những cái chết bí ẩn.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 27 tập</span>
+                    <span>⭐ 4.6/5</span>
+                    <span>👁️ 1.4M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Parasyte</h3>
+                <p class="novel-author">Tác giả: Hitoshi Iwaaki</p>
+                <p class="novel-description">
+                    Shinichi Izumi bị ký sinh trùng xâm nhập vào tay phải. 
+                    Anh phải học cách sống chung với Migi và chống lại các ký sinh trùng khác.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 10 tập</span>
+                    <span>⭐ 4.5/5</span>
+                    <span>👁️ 1.2M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Monster</h3>
+                <p class="novel-author">Tác giả: Naoki Urasawa</p>
+                <p class="novel-description">
+                    Dr. Kenzo Tenma cứu một cậu bé thay vì thị trưởng. 
+                    Cậu bé đó trở thành kẻ giết người hàng loạt và Tenma phải truy tìm.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 18 tập</span>
+                    <span>⭐ 4.4/5</span>
+                    <span>👁️ 1.1M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Death Note</h3>
+                <p class="novel-author">Tác giả: Tsugumi Ohba</p>
+                <p class="novel-description">
+                    Light Yagami tìm thấy Death Note - cuốn sổ có thể giết người. 
+                    Anh sử dụng nó để tạo ra thế giới mới và đối đầu với L.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 12 tập</span>
+                    <span>⭐ 4.3/5</span>
+                    <span>👁️ 2.8M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Chainsaw Man</h3>
+                <p class="novel-author">Tác giả: Tatsuki Fujimoto</p>
+                <p class="novel-description">
+                    Denji trở thành Devil Hunter để trả nợ. Sau khi chết, 
+                    anh hợp nhất với Pochita và trở thành Chainsaw Man.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 11 tập</span>
+                    <span>⭐ 4.2/5</span>
+                    <span>👁️ 1.1M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Jujutsu Kaisen</h3>
+                <p class="novel-author">Tác giả: Gege Akutami</p>
+                <p class="novel-description">
+                    Yuji Itadori nuốt một ngón tay của Ryomen Sukuna để cứu bạn bè. 
+                    Anh phải học Jujutsu để kiểm soát sức mạnh quỷ dữ bên trong.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 25 tập</span>
+                    <span>⭐ 4.1/5</span>
+                    <span>👁️ 1.7M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Demon Slayer</h3>
+                <p class="novel-author">Tác giả: Koyoharu Gotouge</p>
+                <p class="novel-description">
+                    Tanjiro trở thành Demon Slayer để cứu em gái Nezuko khỏi lời nguyền quỷ dữ. 
+                    Anh phải đối mặt với những trận chiến khốc liệt và bí mật về quỷ.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 23 tập</span>
+                    <span>⭐ 4.0/5</span>
+                    <span>👁️ 3.2M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>&copy; 2024 ANIME LIGHT NOVEL. Tất cả quyền được bảo lưu.</p>
+            <p>Thể loại: Anime Kinh Dị - Những câu chuyện rùng rợn</p>
+        </footer>
+    </div>
+</body>
+</html> 

@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Khoa Học Viễn Tưởng - Light Novel</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #00BFFF 0%, #1E90FF 50%, #4169E1 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            padding: 40px 0;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            margin-bottom: 40px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+
+        .main-title {
+            font-size: 3rem;
+            font-weight: 900;
+            color: #FFFFFF;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #E0FFFF;
+            font-weight: 500;
+        }
+
+        .back-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: linear-gradient(135deg, #00BFFF, #1E90FF);
+            color: white;
+            text-decoration: none;
+            border-radius: 20px;
+            font-weight: 600;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .back-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 191, 255, 0.4);
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .novel-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .novel-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #00BFFF, #1E90FF);
+        }
+
+        .novel-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .novel-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #0066CC;
+            margin-bottom: 10px;
+        }
+
+        .novel-author {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+
+        .novel-description {
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .novel-stats {
+            display: flex;
+            justify-content: space-between;
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        .read-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: linear-gradient(135deg, #00BFFF, #1E90FF);
+            color: white;
+            text-decoration: none;
+            border-radius: 20px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            margin-top: 15px;
+        }
+
+        .read-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 191, 255, 0.4);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: rgba(0, 191, 255, 0.2);
+            border-radius: 20px;
+            color: #E0FFFF;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="main-title">🚀 ANIME KHOA HỌC VIỄN TƯỞNG</h1>
+            <p class="subtitle">Những câu chuyện về tương lai và công nghệ</p>
+            <a href="index.html" class="back-btn">← Quay Lại Trang Chủ</a>
+        </header>
+
+        <div class="content-grid">
+            <div class="novel-card">
+                <h3 class="novel-title">Steins;Gate</h3>
+                <p class="novel-author">Tác giả: Chiyomaru Shikura</p>
+                <p class="novel-description">
+                    Rintaro Okabe phát minh ra máy thay đổi thời gian. 
+                    Anh phải sử dụng nó để cứu người yêu và ngăn chặn thảm họa.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 3 tập</span>
+                    <span>⭐ 4.9/5</span>
+                    <span>👁️ 1.4M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Ghost in the Shell</h3>
+                <p class="novel-author">Tác giả: Masamune Shirow</p>
+                <p class="novel-description">
+                    Major Motoko Kusanagi điều tra vụ án liên quan đến Puppet Master. 
+                    Cô khám phá bản chất của ý thức và nhân loại trong thế giới cyberpunk.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 3 tập</span>
+                    <span>⭐ 4.8/5</span>
+                    <span>👁️ 1.2M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Akira</h3>
+                <p class="novel-author">Tác giả: Katsuhiro Otomo</p>
+                <p class="novel-description">
+                    Tetsuo Shima phát triển sức mạnh tâm linh mạnh mẽ. 
+                    Anh phải đối mặt với sức mạnh của Akira và bí mật về thế giới.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 6 tập</span>
+                    <span>⭐ 4.7/5</span>
+                    <span>👁️ 1.1M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Serial Experiments Lain</h3>
+                <p class="novel-author">Tác giả: Chiaki J. Konaka</p>
+                <p class="novel-description">
+                    Lain Iwakura nhận được email từ một học sinh đã chết. 
+                    Cô khám phá thế giới Wired và bí mật về thực tại.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 1 tập</span>
+                    <span>⭐ 4.6/5</span>
+                    <span>👁️ 850K lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Psycho-Pass</h3>
+                <p class="novel-author">Tác giả: Gen Urobuchi</p>
+                <p class="novel-description">
+                    Akane Tsunemori làm việc tại Public Safety Bureau. 
+                    Cô điều tra tội phạm trong thế giới nơi hệ thống Sybil đánh giá con người.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 5 tập</span>
+                    <span>⭐ 4.5/5</span>
+                    <span>👁️ 1.3M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Ergo Proxy</h3>
+                <p class="novel-author">Tác giả: Dai Satō</p>
+                <p class="novel-description">
+                    Re-l Mayer điều tra vụ án liên quan đến Proxy. 
+                    Cô khám phá bí mật về thành phố Romdo và thế giới bên ngoài.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 1 tập</span>
+                    <span>⭐ 4.4/5</span>
+                    <span>👁️ 720K lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Texhnolyze</h3>
+                <p class="novel-author">Tác giả: Chiaki J. Konaka</p>
+                <p class="novel-description">
+                    Ichise mất tay chân và được cấy ghép Texhnolyze. 
+                    Anh khám phá bí mật về Lux và sự tồn tại của con người.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 1 tập</span>
+                    <span>⭐ 4.3/5</span>
+                    <span>👁️ 650K lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Blame!</h3>
+                <p class="novel-author">Tác giả: Tsutomu Nihei</p>
+                <p class="novel-description">
+                    Killy tìm kiếm người có Net Terminal Gene. 
+                    Anh khám phá thế giới Megastructure và đối mặt với Safeguard.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 10 tập</span>
+                    <span>⭐ 4.2/5</span>
+                    <span>👁️ 580K lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Battle Angel Alita</h3>
+                <p class="novel-author">Tác giả: Yukito Kishiro</p>
+                <p class="novel-description">
+                    Alita được tìm thấy bởi Daisuke Ido. 
+                    Cô khám phá thế giới Scrapyard và tìm kiếm ký ức của mình.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 9 tập</span>
+                    <span>⭐ 4.1/5</span>
+                    <span>👁️ 520K lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Eden: It's an Endless World!</h3>
+                <p class="novel-author">Tác giả: Hiroki Endo</p>
+                <p class="novel-description">
+                    Elijah Ballard sống trong thế giới hậu tận thế. 
+                    Anh khám phá bí mật về virus và tương lai của nhân loại.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 18 tập</span>
+                    <span>⭐ 4.0/5</span>
+                    <span>👁️ 480K lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>&copy; 2024 ANIME LIGHT NOVEL. Tất cả quyền được bảo lưu.</p>
+            <p>Thể loại: Anime Khoa Học Viễn Tưởng - Những câu chuyện về tương lai</p>
+        </footer>
+    </div>
+</body>
+</html> 

@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Học Đường - Light Novel</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #4CAF50 0%, #8BC34A 50%, #CDDC39 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            padding: 40px 0;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            margin-bottom: 40px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+
+        .main-title {
+            font-size: 3rem;
+            font-weight: 900;
+            color: #FFFFFF;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #E8F5E8;
+            font-weight: 500;
+        }
+
+        .back-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: linear-gradient(135deg, #4CAF50, #8BC34A);
+            color: white;
+            text-decoration: none;
+            border-radius: 20px;
+            font-weight: 600;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .back-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(76, 175, 80, 0.4);
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .novel-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .novel-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #4CAF50, #8BC34A);
+        }
+
+        .novel-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .novel-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #2E7D32;
+            margin-bottom: 10px;
+        }
+
+        .novel-author {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+
+        .novel-description {
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .novel-stats {
+            display: flex;
+            justify-content: space-between;
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        .read-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: linear-gradient(135deg, #4CAF50, #8BC34A);
+            color: white;
+            text-decoration: none;
+            border-radius: 20px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            margin-top: 15px;
+        }
+
+        .read-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(76, 175, 80, 0.4);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: rgba(76, 175, 80, 0.2);
+            border-radius: 20px;
+            color: #E8F5E8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="main-title">🎓 ANIME HỌC ĐƯỜNG</h1>
+            <p class="subtitle">Những câu chuyện tuổi học trò và tình bạn đẹp</p>
+            <a href="index.html" class="back-btn">← Quay Lại Trang Chủ</a>
+        </header>
+
+        <div class="content-grid">
+            <div class="novel-card">
+                <h3 class="novel-title">Kimi ni Todoke</h3>
+                <p class="novel-author">Tác giả: Karuho Shiina</p>
+                <p class="novel-description">
+                    Sawako bị hiểu nhầm là Sadako vì vẻ ngoài đáng sợ. 
+                    Kazehaya là người đầu tiên thấy được vẻ đẹp thật sự của cô.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 30 tập</span>
+                    <span>⭐ 4.9/5</span>
+                    <span>👁️ 2.1M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Toradora!</h3>
+                <p class="novel-author">Tác giả: Yuyuko Takemiya</p>
+                <p class="novel-description">
+                    Ryuuji và Taiga giúp nhau theo đuổi người mình thích. 
+                    Nhưng dần dần họ phát hiện tình cảm thật sự của mình.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 10 tập</span>
+                    <span>⭐ 4.8/5</span>
+                    <span>👁️ 1.8M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Oregairu</h3>
+                <p class="novel-author">Tác giả: Wataru Watari</p>
+                <p class="novel-description">
+                    Hachiman Hikigaya - một học sinh cô đơn được giao nhiệm vụ 
+                    giúp đỡ các học sinh khác trong Service Club.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 14 tập</span>
+                    <span>⭐ 4.7/5</span>
+                    <span>👁️ 1.6M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Horimiya</h3>
+                <p class="novel-author">Tác giả: HERO</p>
+                <p class="novel-description">
+                    Hori và Miyamura có những bí mật riêng ở trường học. 
+                    Khi phát hiện ra, họ bắt đầu mối quan hệ đặc biệt.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 16 tập</span>
+                    <span>⭐ 4.6/5</span>
+                    <span>👁️ 1.5M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Kaguya-sama</h3>
+                <p class="novel-author">Tác giả: Aka Akasaka</p>
+                <p class="novel-description">
+                    Kaguya và Miyuki là hai thiên tài nhưng quá tự hào để thổ lộ tình cảm. 
+                    Họ tham gia vào cuộc chiến tâm lý để buộc đối phương thổ lộ trước.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 28 tập</span>
+                    <span>⭐ 4.5/5</span>
+                    <span>👁️ 1.4M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Orange</h3>
+                <p class="novel-author">Tác giả: Ichigo Takano</p>
+                <p class="novel-description">
+                    Naho nhận được lá thư từ chính mình trong tương lai, cảnh báo về 
+                    cái chết của Kakeru - người bạn mà cô yêu thầm lặng.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 5 tập</span>
+                    <span>⭐ 4.4/5</span>
+                    <span>👁️ 1.2M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">A Silent Voice</h3>
+                <p class="novel-author">Tác giả: Yoshitoki Ōima</p>
+                <p class="novel-description">
+                    Shoya Ishida từng bắt nạt Shoko Nishimiya - một cô gái khiếm thính. 
+                    Nhiều năm sau, anh tìm cách chuộc lỗi và phát triển tình cảm đặc biệt.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 7 tập</span>
+                    <span>⭐ 4.3/5</span>
+                    <span>👁️ 1.1M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Your Lie in April</h3>
+                <p class="novel-author">Tác giả: Naoshi Arakawa</p>
+                <p class="novel-description">
+                    Kousei Arima từ bỏ piano sau cái chết của mẹ. 
+                    Kaori Miyazono xuất hiện và thay đổi cuộc sống của anh.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 11 tập</span>
+                    <span>⭐ 4.2/5</span>
+                    <span>👁️ 980K lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Classroom of the Elite</h3>
+                <p class="novel-author">Tác giả: Syougo Kinugasa</p>
+                <p class="novel-description">
+                    Ayanokouji Kiyotaka học tại trường trung học cao cấp với hệ thống điểm độc đáo. 
+                    Anh phải cạnh tranh với các học sinh khác để tồn tại.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 15 tập</span>
+                    <span>⭐ 4.1/5</span>
+                    <span>👁️ 850K lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">The Quintessential Quintuplets</h3>
+                <p class="novel-author">Tác giả: Negi Haruba</p>
+                <p class="novel-description">
+                    Futaro Uesugi trở thành gia sư cho 5 chị em sinh đôi. 
+                    Anh phải giúp họ học tập và dần dần phát triển tình cảm.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 14 tập</span>
+                    <span>⭐ 4.0/5</span>
+                    <span>👁️ 720K lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>&copy; 2024 ANIME LIGHT NOVEL. Tất cả quyền được bảo lưu.</p>
+            <p>Thể loại: Anime Học Đường - Những câu chuyện tuổi học trò</p>
+        </footer>
+    </div>
+</body>
+</html> 

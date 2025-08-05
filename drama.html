@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Drama - Light Novel</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #673AB7 0%, #3F51B5 50%, #2196F3 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            padding: 40px 0;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            margin-bottom: 40px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+
+        .main-title {
+            font-size: 3rem;
+            font-weight: 900;
+            color: #FFFFFF;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #E8EAF6;
+            font-weight: 500;
+        }
+
+        .back-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: linear-gradient(135deg, #673AB7, #3F51B5);
+            color: white;
+            text-decoration: none;
+            border-radius: 20px;
+            font-weight: 600;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .back-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(103, 58, 183, 0.4);
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .novel-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .novel-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #673AB7, #3F51B5);
+        }
+
+        .novel-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .novel-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #512DA8;
+            margin-bottom: 10px;
+        }
+
+        .novel-author {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+
+        .novel-description {
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .novel-stats {
+            display: flex;
+            justify-content: space-between;
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        .read-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: linear-gradient(135deg, #673AB7, #3F51B5);
+            color: white;
+            text-decoration: none;
+            border-radius: 20px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            margin-top: 15px;
+        }
+
+        .read-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(103, 58, 183, 0.4);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: rgba(103, 58, 183, 0.2);
+            border-radius: 20px;
+            color: #E8EAF6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="main-title">🎭 ANIME DRAMA</h1>
+            <p class="subtitle">Những câu chuyện cảm động và đầy cảm xúc</p>
+            <a href="index.html" class="back-btn">← Quay Lại Trang Chủ</a>
+        </header>
+
+        <div class="content-grid">
+            <div class="novel-card">
+                <h3 class="novel-title">March Comes in Like a Lion</h3>
+                <p class="novel-author">Tác giả: Chica Umino</p>
+                <p class="novel-description">
+                    Rei Kiriyama - kỳ thủ shogi chuyên nghiệp trẻ tuổi gặp khủng hoảng tâm lý. 
+                    Gia đình Kawamoto giúp anh vượt qua nỗi đau và tìm lại niềm vui cuộc sống.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 16 tập</span>
+                    <span>⭐ 4.9/5</span>
+                    <span>👁️ 1.8M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Your Lie in April</h3>
+                <p class="novel-author">Tác giả: Naoshi Arakawa</p>
+                <p class="novel-description">
+                    Kousei Arima từ bỏ piano sau cái chết của mẹ. 
+                    Kaori Miyazono xuất hiện và thay đổi cuộc sống của anh mãi mãi.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 11 tập</span>
+                    <span>⭐ 4.8/5</span>
+                    <span>👁️ 2.1M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">A Silent Voice</h3>
+                <p class="novel-author">Tác giả: Yoshitoki Ōima</p>
+                <p class="novel-description">
+                    Shoya Ishida từng bắt nạt Shoko Nishimiya - một cô gái khiếm thính. 
+                    Nhiều năm sau, anh tìm cách chuộc lỗi và phát triển tình cảm đặc biệt.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 7 tập</span>
+                    <span>⭐ 4.7/5</span>
+                    <span>👁️ 1.9M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Orange</h3>
+                <p class="novel-author">Tác giả: Ichigo Takano</p>
+                <p class="novel-description">
+                    Naho nhận được lá thư từ chính mình trong tương lai, cảnh báo về 
+                    cái chết của Kakeru - người bạn mà cô yêu thầm lặng.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 5 tập</span>
+                    <span>⭐ 4.6/5</span>
+                    <span>👁️ 1.5M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">I Want to Eat Your Pancreas</h3>
+                <p class="novel-author">Tác giả: Yoru Sumino</p>
+                <p class="novel-description">
+                    Một câu chuyện tình yêu đầy cảm động giữa một cô gái mắc bệnh hiểm nghèo 
+                    và một chàng trai cô đơn, cùng nhau trải qua những ngày cuối đời.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 1 tập</span>
+                    <span>⭐ 4.5/5</span>
+                    <span>👁️ 1.3M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Anohana</h3>
+                <p class="novel-author">Tác giả: Mari Okada</p>
+                <p class="novel-description">
+                    Jinta Yadomi gặp lại hồn ma của Menma - người bạn thời thơ ấu đã chết. 
+                    Anh phải thực hiện ước nguyện cuối cùng của cô để giải thoát linh hồn.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 3 tập</span>
+                    <span>⭐ 4.4/5</span>
+                    <span>👁️ 1.1M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Clannad</h3>
+                <p class="novel-author">Tác giả: Key</p>
+                <p class="novel-description">
+                    Tomoya Okazaki gặp Nagisa Furukawa và giúp cô khôi phục câu lạc bộ kịch. 
+                    Họ cùng nhau trải qua những thăng trầm của cuộc sống và tình yêu.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 8 tập</span>
+                    <span>⭐ 4.3/5</span>
+                    <span>👁️ 980K lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Plastic Memories</h3>
+                <p class="novel-author">Tác giả: Naotaka Hayashi</p>
+                <p class="novel-description">
+                    Tsukasa Mizugaki làm việc tại công ty thu hồi Giftia - robot có tuổi thọ giới hạn. 
+                    Anh và Isla cùng nhau thực hiện nhiệm vụ cuối cùng.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 1 tập</span>
+                    <span>⭐ 4.2/5</span>
+                    <span>👁️ 850K lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Violet Evergarden</h3>
+                <p class="novel-author">Tác giả: Kana Akatsuki</p>
+                <p class="novel-description">
+                    Violet Evergarden - cựu binh trở thành Ghost Writer để hiểu ý nghĩa của "Tôi yêu em". 
+                    Cô viết thư cho mọi người và học về tình yêu.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 4 tập</span>
+                    <span>⭐ 4.1/5</span>
+                    <span>👁️ 720K lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">The Garden of Words</h3>
+                <p class="novel-author">Tác giả: Makoto Shinkai</p>
+                <p class="novel-description">
+                    Takao gặp Yukari trong một công viên vào những ngày mưa. 
+                    Họ chia sẻ những khoảnh khắc đặc biệt và tình cảm dần nảy nở.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 1 tập</span>
+                    <span>⭐ 4.0/5</span>
+                    <span>👁️ 650K lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>&copy; 2024 ANIME LIGHT NOVEL. Tất cả quyền được bảo lưu.</p>
+            <p>Thể loại: Anime Drama - Những câu chuyện cảm động và đầy cảm xúc</p>
+        </footer>
+    </div>
+</body>
+</html> 

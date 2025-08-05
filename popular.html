@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phổ Biến - ANIME LIGHT NOVEL</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #FF6B6B 0%, #4ECDC4 50%, #45B7D1 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header Styles */
+        .header {
+            text-align: center;
+            padding: 40px 0;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(15px);
+            border-radius: 25px;
+            margin-bottom: 40px;
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .page-title {
+            font-size: 3rem;
+            font-weight: 900;
+            color: #2C3E50;
+            text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.6);
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from {
+                text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.6), 0 0 20px rgba(44, 62, 80, 0.4);
+            }
+            to {
+                text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.6), 0 0 30px rgba(44, 62, 80, 0.7);
+            }
+        }
+
+        .page-subtitle {
+            font-size: 1.3rem;
+            color: #34495E;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .back-btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: linear-gradient(135deg, #FF6B6B, #4ECDC4);
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            margin-top: 20px;
+            box-shadow: 0 5px 15px rgba(255, 107, 107, 0.3);
+        }
+
+        .back-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(255, 107, 107, 0.4);
+        }
+
+        /* Content Grid */
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        .novel-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .novel-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #FF6B6B, #4ECDC4, #45B7D1);
+        }
+
+        .novel-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .novel-title {
+            font-size: 1.4rem;
+            color: #2C3E50;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .novel-author {
+            color: #7F8C8D;
+            font-style: italic;
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+
+        .novel-description {
+            color: #555;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .novel-stats {
+            display: flex;
+            justify-content: space-between;
+            color: #95A5A6;
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .popularity-badge {
+            background: linear-gradient(135deg, #FF6B6B, #FF8E53);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+            display: inline-block;
+        }
+
+        .read-btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: linear-gradient(135deg, #FF6B6B, #4ECDC4);
+            color: white;
+            text-decoration: none;
+            border-radius: 20px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            margin-top: 15px;
+        }
+
+        .read-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(255, 107, 107, 0.4);
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: rgba(44, 62, 80, 0.2);
+            border-radius: 20px;
+            color: #2C3E50;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .page-title {
+                font-size: 2.5rem;
+                letter-spacing: 2px;
+            }
+            
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .page-title {
+                font-size: 2rem;
+                letter-spacing: 1px;
+            }
+            
+            .container {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="page-title">PHỔ BIẾN</h1>
+            <p class="page-subtitle">Những Truyện Light Novel Được Yêu Thích Nhất</p>
+            <a href="index.html" class="back-btn">← Quay Lại Trang Chủ</a>
+        </header>
+
+        <!-- Popular Novels Grid -->
+        <div class="content-grid">
+            <div class="novel-card">
+                <div class="popularity-badge">🔥 #1 BẢNG XẾP HẠNG</div>
+                <h3 class="novel-title">Sword Art Online</h3>
+                <p class="novel-author">Tác giả: Reki Kawahara</p>
+                <p class="novel-description">
+                    Kirito, một game thủ đơn độc, bị mắc kẹt trong thế giới game ảo. Để giải thoát mọi người, 
+                    anh phải vượt qua 100 tầng của Aincrad. Một câu chuyện về tình yêu, tình bạn và sự hy sinh 
+                    trong thế giới ảo đầy nguy hiểm.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 25 tập</span>
+                    <span>⭐ 4.9/5</span>
+                    <span>👁️ 2.5M lượt xem</span>
+                    <span>💬 15K bình luận</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <div class="popularity-badge">🥈 #2 BẢNG XẾP HẠNG</div>
+                <h3 class="novel-title">Overlord</h3>
+                <p class="novel-author">Tác giả: Kugane Maruyama</p>
+                <p class="novel-description">
+                    Momonga, một game thủ, bị mắc kẹt trong thế giới game với vai trò là Overlord của Nazarick. 
+                    Anh phải thích nghi với thế giới mới và bảo vệ vương quốc của mình khỏi những mối đe dọa bên ngoài.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 16 tập</span>
+                    <span>⭐ 4.8/5</span>
+                    <span>👁️ 1.8M lượt xem</span>
+                    <span>💬 12K bình luận</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <div class="popularity-badge">🥉 #3 BẢNG XẾP HẠNG</div>
+                <h3 class="novel-title">Re:Zero - Starting Life in Another World</h3>
+                <p class="novel-author">Tác giả: Tappei Nagatsuki</p>
+                <p class="novel-description">
+                    Subaru Natsuki được đưa đến một thế giới fantasy và có khả năng quay ngược thời gian khi chết. 
+                    Anh phải sử dụng khả năng này để cứu những người mình yêu thương và khám phá bí mật của thế giới mới.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 30 tập</span>
+                    <span>⭐ 4.7/5</span>
+                    <span>👁️ 1.6M lượt xem</span>
+                    <span>💬 10K bình luận</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <div class="popularity-badge">⭐ TOP 10</div>
+                <h3 class="novel-title">Konosuba: God's Blessing on This Wonderful World!</h3>
+                <p class="novel-author">Tác giả: Natsume Akatsuki</p>
+                <p class="novel-description">
+                    Kazuma Satou chết một cách đáng thương và được đưa đến thế giới fantasy với một nữ thần kém cỏi. 
+                    Cùng với những đồng đội đặc biệt, họ bắt đầu cuộc phiêu lưu hài hước và đầy thử thách.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 17 tập</span>
+                    <span>⭐ 4.6/5</span>
+                    <span>👁️ 1.4M lượt xem</span>
+                    <span>💬 8K bình luận</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <div class="popularity-badge">⭐ TOP 10</div>
+                <h3 class="novel-title">No Game No Life</h3>
+                <p class="novel-author">Tác giả: Yuu Kamiya</p>
+                <p class="novel-description">
+                    Hai anh em game thủ thiên tài được đưa đến thế giới nơi mọi xung đột được giải quyết bằng game. 
+                    Sử dụng trí thông minh và chiến thuật, họ quyết tâm thống trị thế giới Disboard.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 12 tập</span>
+                    <span>⭐ 4.5/5</span>
+                    <span>👁️ 1.2M lượt xem</span>
+                    <span>💬 7K bình luận</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <div class="popularity-badge">⭐ TOP 10</div>
+                <h3 class="novel-title">The Rising of the Shield Hero</h3>
+                <p class="novel-author">Tác giả: Aneko Yusagi</p>
+                <p class="novel-description">
+                    Naofumi Iwatani được triệu hồi làm một trong bốn anh hùng, nhưng bị phản bội và vu oan. 
+                    Với chỉ có chiếc khiên, anh phải tự mình trở nên mạnh mẽ để bảo vệ thế giới và chứng minh sự trong sạch.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 22 tập</span>
+                    <span>⭐ 4.4/5</span>
+                    <span>👁️ 1.1M lượt xem</span>
+                    <span>💬 6K bình luận</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <div class="popularity-badge">⭐ TOP 10</div>
+                <h3 class="novel-title">That Time I Got Reincarnated as a Slime</h3>
+                <p class="novel-author">Tác giả: Fuse</p>
+                <p class="novel-description">
+                    Satoru Mikami chết và được tái sinh thành một slime với khả năng hấp thụ và sao chép kỹ năng. 
+                    Bắt đầu từ con số không, anh xây dựng vương quốc của riêng mình và bảo vệ những người yêu thương.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 20 tập</span>
+                    <span>⭐ 4.3/5</span>
+                    <span>👁️ 1.0M lượt xem</span>
+                    <span>💬 5K bình luận</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <div class="popularity-badge">⭐ TOP 10</div>
+                <h3 class="novel-title">Log Horizon</h3>
+                <p class="novel-author">Tác giả: Mamare Touno</p>
+                <p class="novel-description">
+                    Khi 30,000 game thủ bị mắc kẹt trong MMORPG Elder Tale, Shiroe phải sử dụng trí thông minh 
+                    và chiến thuật để tổ chức cộng đồng và tìm cách trở về thế giới thực.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 15 tập</span>
+                    <span>⭐ 4.2/5</span>
+                    <span>👁️ 950K lượt xem</span>
+                    <span>💬 4K bình luận</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <div class="popularity-badge">⭐ TOP 10</div>
+                <h3 class="novel-title">Accel World</h3>
+                <p class="novel-author">Tác giả: Reki Kawahara</p>
+                <p class="novel-description">
+                    Haruyuki Arita, một học sinh bị bắt nạt, được cài đặt Brain Burst - một game thực tế ảo. 
+                    Anh phải chiến đấu để bảo vệ những người mình yêu thương và khám phá bí mật của thế giới Accelerated World.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 26 tập</span>
+                    <span>⭐ 4.1/5</span>
+                    <span>👁️ 900K lượt xem</span>
+                    <span>💬 3K bình luận</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <div class="popularity-badge">⭐ TOP 10</div>
+                <h3 class="novel-title">Grimgar of Fantasy and Ash</h3>
+                <p class="novel-author">Tác giả: Ao Jūmonji</p>
+                <p class="novel-description">
+                    Một nhóm người thức tỉnh trong thế giới fantasy mà không có ký ức. Họ phải học cách chiến đấu, 
+                    sinh tồn và tìm hiểu về quá khứ của mình trong thế giới Grimgar đầy nguy hiểm.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 18 tập</span>
+                    <span>⭐ 4.0/5</span>
+                    <span>👁️ 850K lượt xem</span>
+                    <span>💬 2K bình luận</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <div class="popularity-badge">⭐ TOP 10</div>
+                <h3 class="novel-title">The Devil is a Part-Timer!</h3>
+                <p class="novel-author">Tác giả: Satoshi Wagahara</p>
+                <p class="novel-description">
+                    Maou Satan, vua của thế giới Ente Isla, bị đánh bại và phải chạy trốn đến Tokyo. 
+                    Để sinh tồn, anh phải làm việc tại một cửa hàng thức ăn nhanh và đối mặt với những thử thách mới.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 21 tập</span>
+                    <span>⭐ 4.0/5</span>
+                    <span>👁️ 800K lượt xem</span>
+                    <span>💬 2K bình luận</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <div class="popularity-badge">⭐ TOP 10</div>
+                <h3 class="novel-title">Spice and Wolf</h3>
+                <p class="novel-author">Tác giả: Isuna Hasekura</p>
+                <p class="novel-description">
+                    Lawrence, một thương nhân, gặp Holo - một nữ thần sói. Cùng nhau, họ du hành qua các vùng đất 
+                    để tìm quê hương của Holo, vừa kinh doanh vừa đối mặt với những thử thách trên đường đi.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 24 tập</span>
+                    <span>⭐ 4.0/5</span>
+                    <span>👁️ 750K lượt xem</span>
+                    <span>💬 2K bình luận</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2024 TRANG WEB TRUYỆN LIGHT NOVEL. Tất cả quyền được bảo lưu.</p>
+            <p>Website được thiết kế với ❤️ cho cộng đồng yêu thích light novel</p>
+        </footer>
+    </div>
+</body>
+</html> 

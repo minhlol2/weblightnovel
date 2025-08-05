@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Lịch Sử - Light Novel</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #8B4513 0%, #D2691E 50%, #F4A460 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            padding: 40px 0;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            margin-bottom: 40px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+
+        .main-title {
+            font-size: 3rem;
+            font-weight: 900;
+            color: #FFFFFF;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #FFF8DC;
+            font-weight: 500;
+        }
+
+        .back-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: linear-gradient(135deg, #8B4513, #D2691E);
+            color: white;
+            text-decoration: none;
+            border-radius: 20px;
+            font-weight: 600;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .back-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(139, 69, 19, 0.4);
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .novel-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .novel-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #8B4513, #D2691E);
+        }
+
+        .novel-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .novel-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #8B4513;
+            margin-bottom: 10px;
+        }
+
+        .novel-author {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+
+        .novel-description {
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .novel-stats {
+            display: flex;
+            justify-content: space-between;
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        .read-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: linear-gradient(135deg, #8B4513, #D2691E);
+            color: white;
+            text-decoration: none;
+            border-radius: 20px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            margin-top: 15px;
+        }
+
+        .read-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(139, 69, 19, 0.4);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: rgba(139, 69, 19, 0.2);
+            border-radius: 20px;
+            color: #FFF8DC;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="main-title">🏛️ ANIME LỊCH SỬ</h1>
+            <p class="subtitle">Những câu chuyện về lịch sử và quá khứ</p>
+            <a href="index.html" class="back-btn">← Quay Lại Trang Chủ</a>
+        </header>
+
+        <div class="content-grid">
+            <div class="novel-card">
+                <h3 class="novel-title">Vinland Saga</h3>
+                <p class="novel-author">Tác giả: Makoto Yukimura</p>
+                <p class="novel-description">
+                    Thorfinn Karlsefni tìm kiếm báo thù cho cha. 
+                    Anh tham gia vào cuộc chiến giữa các viking và khám phá Vinland.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 27 tập</span>
+                    <span>⭐ 4.9/5</span>
+                    <span>👁️ 1.8M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Golden Kamuy</h3>
+                <p class="novel-author">Tác giả: Satoru Noda</p>
+                <p class="novel-description">
+                    Saichi Sugimoto tìm kiếm kho báu Ainu. 
+                    Anh cùng Asirpa khám phá Hokkaido và đối mặt với các thế lực khác.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 31 tập</span>
+                    <span>⭐ 4.8/5</span>
+                    <span>👁️ 1.5M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Kingdom</h3>
+                <p class="novel-author">Tác giả: Yasuhisa Hara</p>
+                <p class="novel-description">
+                    Xin và Piao mơ ước trở thành tướng quân. 
+                    Họ tham gia vào cuộc chiến thống nhất Trung Quốc thời Chiến Quốc.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 70+ tập</span>
+                    <span>⭐ 4.7/5</span>
+                    <span>👁️ 2.1M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Drifters</h3>
+                <p class="novel-author">Tác giả: Kouta Hirano</p>
+                <p class="novel-description">
+                    Toyohisa Shimazu được đưa đến thế giới khác. 
+                    Anh cùng các nhân vật lịch sử khác tham gia cuộc chiến Drifters vs Ends.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 6 tập</span>
+                    <span>⭐ 4.6/5</span>
+                    <span>👁️ 1.2M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Arslan Senki</h3>
+                <p class="novel-author">Tác giả: Yoshiki Tanaka</p>
+                <p class="novel-description">
+                    Arslan - hoàng tử Pars phải khôi phục vương quốc. 
+                    Anh cùng các đồng minh đánh bại Lusitania và lấy lại ngai vàng.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 19 tập</span>
+                    <span>⭐ 4.5/5</span>
+                    <span>👁️ 980K lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Berserk</h3>
+                <p class="novel-author">Tác giả: Kentaro Miura</p>
+                <p class="novel-description">
+                    Guts - chiến binh đen tìm kiếm báo thù. 
+                    Anh đối mặt với Griffith và khám phá thế giới fantasy đen tối.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 41 tập</span>
+                    <span>⭐ 4.4/5</span>
+                    <span>👁️ 2.5M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Vagabond</h3>
+                <p class="novel-author">Tác giả: Takehiko Inoue</p>
+                <p class="novel-description">
+                    Miyamoto Musashi tìm kiếm con đường kiếm sĩ. 
+                    Anh du hành khắp Nhật Bản và đối mặt với nhiều thử thách.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 37 tập</span>
+                    <span>⭐ 4.3/5</span>
+                    <span>👁️ 1.7M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Shoukoku no Altair</h3>
+                <p class="novel-author">Tác giả: Kotono Kato</p>
+                <p class="novel-description">
+                    Mahmut - Pasha trẻ tuổi phải bảo vệ đế quốc Türkiye. 
+                    Anh sử dụng trí thông minh để đối phó với các mối đe dọa.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 24 tập</span>
+                    <span>⭐ 4.2/5</span>
+                    <span>👁️ 850K lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Nobunaga no Chef</h3>
+                <p class="novel-author">Tác giả: Mitsuru Nishimura</p>
+                <p class="novel-description">
+                    Ken - đầu bếp hiện đại được đưa về thời Sengoku. 
+                    Anh phục vụ Oda Nobunaga và thay đổi lịch sử bằng ẩm thực.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 15 tập</span>
+                    <span>⭐ 4.1/5</span>
+                    <span>👁️ 720K lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Shoukoku no Altair</h3>
+                <p class="novel-author">Tác giả: Kotono Kato</p>
+                <p class="novel-description">
+                    Mahmut - Pasha trẻ tuổi phải bảo vệ đế quốc Türkiye. 
+                    Anh sử dụng trí thông minh để đối phó với các mối đe dọa.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 24 tập</span>
+                    <span>⭐ 4.0/5</span>
+                    <span>👁️ 650K lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>&copy; 2024 ANIME LIGHT NOVEL. Tất cả quyền được bảo lưu.</p>
+            <p>Thể loại: Anime Lịch Sử - Những câu chuyện về lịch sử và quá khứ</p>
+        </footer>
+    </div>
+</body>
+</html> 

@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Âm Nhạc - Light Novel</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #E91E63 0%, #9C27B0 50%, #673AB7 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            padding: 40px 0;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            margin-bottom: 40px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+
+        .main-title {
+            font-size: 3rem;
+            font-weight: 900;
+            color: #FFFFFF;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #F8F9FA;
+            font-weight: 500;
+        }
+
+        .back-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: linear-gradient(135deg, #E91E63, #9C27B0);
+            color: white;
+            text-decoration: none;
+            border-radius: 20px;
+            font-weight: 600;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .back-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(233, 30, 99, 0.4);
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .novel-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .novel-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #E91E63, #9C27B0);
+        }
+
+        .novel-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .novel-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #C2185B;
+            margin-bottom: 10px;
+        }
+
+        .novel-author {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+
+        .novel-description {
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .novel-stats {
+            display: flex;
+            justify-content: space-between;
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        .read-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: linear-gradient(135deg, #E91E63, #9C27B0);
+            color: white;
+            text-decoration: none;
+            border-radius: 20px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            margin-top: 15px;
+        }
+
+        .read-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(233, 30, 99, 0.4);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: rgba(233, 30, 99, 0.2);
+            border-radius: 20px;
+            color: #F8F9FA;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="main-title">🎵 ANIME ÂM NHẠC</h1>
+            <p class="subtitle">Những câu chuyện về âm nhạc và đam mê nghệ thuật</p>
+            <a href="index.html" class="back-btn">← Quay Lại Trang Chủ</a>
+        </header>
+
+        <div class="content-grid">
+            <div class="novel-card">
+                <h3 class="novel-title">Your Lie in April</h3>
+                <p class="novel-author">Tác giả: Naoshi Arakawa</p>
+                <p class="novel-description">
+                    Kousei Arima từ bỏ piano sau cái chết của mẹ. 
+                    Kaori Miyazono xuất hiện và thay đổi cuộc sống của anh mãi mãi.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 11 tập</span>
+                    <span>⭐ 4.9/5</span>
+                    <span>👁️ 2.5M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Nodame Cantabile</h3>
+                <p class="novel-author">Tác giả: Tomoko Ninomiya</p>
+                <p class="novel-description">
+                    Shinichi Chiaki - sinh viên nhạc viện gặp Nodame - một cô gái tài năng nhưng lập dị. 
+                    Họ cùng nhau theo đuổi ước mơ âm nhạc.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 25 tập</span>
+                    <span>⭐ 4.8/5</span>
+                    <span>👁️ 1.8M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">K-On!</h3>
+                <p class="novel-author">Tác giả: Kakifly</p>
+                <p class="novel-description">
+                    Yui Hirasawa gia nhập câu lạc bộ nhạc nhẹ để học guitar. 
+                    Cô và các bạn thành lập ban nhạc và cùng nhau biểu diễn.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 4 tập</span>
+                    <span>⭐ 4.7/5</span>
+                    <span>👁️ 1.6M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Given</h3>
+                <p class="novel-author">Tác giả: Natsuki Kizu</p>
+                <p class="novel-description">
+                    Ritsuka Uenoyama gặp Mafuyu Sato và dạy anh chơi guitar. 
+                    Họ thành lập ban nhạc và phát triển tình cảm đặc biệt.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 7 tập</span>
+                    <span>⭐ 4.6/5</span>
+                    <span>👁️ 1.4M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Beck</h3>
+                <p class="novel-author">Tác giả: Harold Sakuishi</p>
+                <p class="novel-description">
+                    Yukio Tanaka gặp Ryusuke Minami và được giới thiệu vào thế giới rock. 
+                    Anh gia nhập ban nhạc BECK và theo đuổi ước mơ âm nhạc.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 34 tập</span>
+                    <span>⭐ 4.5/5</span>
+                    <span>👁️ 1.2M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Fuuka</h3>
+                <p class="novel-author">Tác giả: Kōji Seo</p>
+                <p class="novel-description">
+                    Yuu Haruna gặp Fuuka Akitsuki và được mời tham gia ban nhạc. 
+                    Họ cùng nhau tạo ra âm nhạc và phát triển tình yêu.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 20 tập</span>
+                    <span>⭐ 4.4/5</span>
+                    <span>👁️ 1.1M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Detroit Metal City</h3>
+                <p class="novel-author">Tác giả: Kiminori Wakasugi</p>
+                <p class="novel-description">
+                    Soichi Negishi mơ ước trở thành ca sĩ indie nhưng phải làm frontman của ban nhạc death metal. 
+                    Anh sống cuộc sống kép đầy hài hước.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 10 tập</span>
+                    <span>⭐ 4.3/5</span>
+                    <span>👁️ 980K lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">White Album 2</h3>
+                <p class="novel-author">Tác giả: Maruto Fumiaki</p>
+                <p class="novel-description">
+                    Haruki Kitahara tham gia câu lạc bộ âm nhạc với Setsuna và Kazusa. 
+                    Họ cùng nhau biểu diễn và phát triển tình cảm phức tạp.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 2 tập</span>
+                    <span>⭐ 4.2/5</span>
+                    <span>👁️ 850K lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Tari Tari</h3>
+                <p class="novel-author">Tác giả: Evergreen</p>
+                <p class="novel-description">
+                    Wakana Sakai từ bỏ âm nhạc sau cái chết của mẹ. 
+                    Cô gặp Konatsu và cùng nhau thành lập câu lạc bộ âm nhạc.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 1 tập</span>
+                    <span>⭐ 4.1/5</span>
+                    <span>👁️ 720K lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Hibike! Euphonium</h3>
+                <p class="novel-author">Tác giả: Ayano Takeda</p>
+                <p class="novel-description">
+                    Kumiko Oumae gia nhập ban nhạc trường và học chơi euphonium. 
+                    Cô cùng các bạn phấn đấu cho cuộc thi âm nhạc quốc gia.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 3 tập</span>
+                    <span>⭐ 4.0/5</span>
+                    <span>👁️ 650K lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>&copy; 2024 ANIME LIGHT NOVEL. Tất cả quyền được bảo lưu.</p>
+            <p>Thể loại: Anime Âm Nhạc - Những câu chuyện về âm nhạc và đam mê</p>
+        </footer>
+    </div>
+</body>
+</html> 

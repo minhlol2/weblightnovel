@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Võ Thuật - Light Novel</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #DC143C 0%, #FF4500 50%, #FF6347 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            padding: 40px 0;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            margin-bottom: 40px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+
+        .main-title {
+            font-size: 3rem;
+            font-weight: 900;
+            color: #FFFFFF;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #FFE4E1;
+            font-weight: 500;
+        }
+
+        .back-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: linear-gradient(135deg, #DC143C, #FF4500);
+            color: white;
+            text-decoration: none;
+            border-radius: 20px;
+            font-weight: 600;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .back-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(220, 20, 60, 0.4);
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .novel-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .novel-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #DC143C, #FF4500);
+        }
+
+        .novel-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .novel-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #B22222;
+            margin-bottom: 10px;
+        }
+
+        .novel-author {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+
+        .novel-description {
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .novel-stats {
+            display: flex;
+            justify-content: space-between;
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        .read-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: linear-gradient(135deg, #DC143C, #FF4500);
+            color: white;
+            text-decoration: none;
+            border-radius: 20px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            margin-top: 15px;
+        }
+
+        .read-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(220, 20, 60, 0.4);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: rgba(220, 20, 60, 0.2);
+            border-radius: 20px;
+            color: #FFE4E1;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="main-title">🥋 ANIME VÕ THUẬT</h1>
+            <p class="subtitle">Những câu chuyện về võ thuật và chiến đấu</p>
+            <a href="index.html" class="back-btn">← Quay Lại Trang Chủ</a>
+        </header>
+
+        <div class="content-grid">
+            <div class="novel-card">
+                <h3 class="novel-title">Baki</h3>
+                <p class="novel-author">Tác giả: Keisuke Itagaki</p>
+                <p class="novel-description">
+                    Baki Hanma tham gia giải đấu võ thuật để trở thành mạnh nhất. 
+                    Anh đối mặt với các võ sĩ mạnh mẽ và học hỏi kỹ thuật mới.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 42 tập</span>
+                    <span>⭐ 4.9/5</span>
+                    <span>👁️ 1.8M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Kengan Ashura</h3>
+                <p class="novel-author">Tác giả: Yabako Sandrovich</p>
+                <p class="novel-description">
+                    Ohma Tokita tham gia giải đấu Kengan để giải quyết xung đột. 
+                    Anh sử dụng kỹ thuật Niko Style và đối mặt với các võ sĩ mạnh.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 27 tập</span>
+                    <span>⭐ 4.8/5</span>
+                    <span>👁️ 1.5M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">History's Strongest Disciple Kenichi</h3>
+                <p class="novel-author">Tác giả: Syun Matsuena</p>
+                <p class="novel-description">
+                    Kenichi Shirahama học võ thuật từ các bậc thầy. 
+                    Anh phải bảo vệ bạn bè và trở thành võ sĩ mạnh mẽ.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 61 tập</span>
+                    <span>⭐ 4.7/5</span>
+                    <span>👁️ 1.2M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">The God of High School</h3>
+                <p class="novel-author">Tác giả: Yongje Park</p>
+                <p class="novel-description">
+                    Jin Mori tham gia giải đấu God of High School. 
+                    Anh sử dụng kỹ thuật Taekwondo và khám phá sức mạnh thần thánh.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 564 chương</span>
+                    <span>⭐ 4.6/5</span>
+                    <span>👁️ 1.1M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Vagabond</h3>
+                <p class="novel-author">Tác giả: Takehiko Inoue</p>
+                <p class="novel-description">
+                    Miyamoto Musashi tìm kiếm con đường kiếm sĩ. 
+                    Anh du hành khắp Nhật Bản và đối mặt với nhiều thử thách.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 37 tập</span>
+                    <span>⭐ 4.5/5</span>
+                    <span>👁️ 1.7M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Rurouni Kenshin</h3>
+                <p class="novel-author">Tác giả: Nobuhiro Watsuki</p>
+                <p class="novel-description">
+                    Himura Kenshin từ bỏ kiếm sát để bảo vệ người vô tội. 
+                    Anh sử dụng Hiten Mitsurugi-ryu và đối mặt với quá khứ.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 28 tập</span>
+                    <span>⭐ 4.4/5</span>
+                    <span>👁️ 1.4M lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Samurai Champloo</h3>
+                <p class="novel-author">Tác giả: Masaru Gotsubo</p>
+                <p class="novel-description">
+                    Mugen và Jin cùng Fuu tìm kiếm samurai hoa hướng dương. 
+                    Họ du hành qua Nhật Bản và đối mặt với nhiều kẻ thù.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 2 tập</span>
+                    <span>⭐ 4.3/5</span>
+                    <span>👁️ 980K lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Blade of the Immortal</h3>
+                <p class="novel-author">Tác giả: Hiroaki Samura</p>
+                <p class="novel-description">
+                    Manji được ban sự bất tử và phải giết 1000 kẻ xấu. 
+                    Anh bảo vệ Rin và đối mặt với các kiếm sĩ mạnh mẽ.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 30 tập</span>
+                    <span>⭐ 4.2/5</span>
+                    <span>👁️ 850K lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Shigurui</h3>
+                <p class="novel-author">Tác giả: Norio Nanjo</p>
+                <p class="novel-description">
+                    Fujiki Gennosuke và Irako Seigen tham gia giải đấu kiếm. 
+                    Họ đối mặt với nhau trong trận chiến sinh tử.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 15 tập</span>
+                    <span>⭐ 4.1/5</span>
+                    <span>👁️ 720K lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+
+            <div class="novel-card">
+                <h3 class="novel-title">Lone Wolf and Cub</h3>
+                <p class="novel-author">Tác giả: Kazuo Koike</p>
+                <p class="novel-description">
+                    Ogami Itto và con trai Daigoro trở thành Ronin. 
+                    Họ tìm kiếm báo thù và đối mặt với nhiều thử thách.
+                </p>
+                <div class="novel-stats">
+                    <span>📖 28 tập</span>
+                    <span>⭐ 4.0/5</span>
+                    <span>👁️ 650K lượt xem</span>
+                </div>
+                <a href="#" class="read-btn">Đọc Ngay</a>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>&copy; 2024 ANIME LIGHT NOVEL. Tất cả quyền được bảo lưu.</p>
+            <p>Thể loại: Anime Võ Thuật - Những câu chuyện về võ thuật và chiến đấu</p>
+        </footer>
+    </div>
+</body>
+</html> 

@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sword Art Online - ANIME LIGHT NOVEL</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header Styles */
+        .header {
+            text-align: center;
+            padding: 40px 0;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(15px);
+            border-radius: 25px;
+            margin-bottom: 40px;
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .series-title {
+            font-size: 3rem;
+            font-weight: 900;
+            color: #2C3E50;
+            text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.6);
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from {
+                text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.6), 0 0 20px rgba(44, 62, 80, 0.4);
+            }
+            to {
+                text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.6), 0 0 30px rgba(44, 62, 80, 0.7);
+            }
+        }
+
+        .series-subtitle {
+            font-size: 1.3rem;
+            color: #34495E;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .back-btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            margin-top: 20px;
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+        }
+
+        .back-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+        }
+
+        /* Series Info Section */
+        .series-info {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(15px);
+            border-radius: 25px;
+            padding: 30px;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .series-description {
+            font-size: 1.2rem;
+            color: #555;
+            text-align: center;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .series-stats {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .stat-item {
+            text-align: center;
+            color: #2C3E50;
+            font-weight: 600;
+        }
+
+        .stat-number {
+            font-size: 1.5rem;
+            color: #667eea;
+        }
+
+        /* Volumes Grid */
+        .volumes-section {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(15px);
+            border-radius: 25px;
+            padding: 30px;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .section-title {
+            font-size: 2.2rem;
+            color: #2C3E50;
+            margin-bottom: 30px;
+            font-weight: 700;
+            text-align: center;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+
+        .volumes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+        }
+
+        .volume-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .volume-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+        }
+
+        .volume-number {
+            font-size: 2rem;
+            color: #667eea;
+            font-weight: 900;
+            margin-bottom: 10px;
+        }
+
+        .volume-title {
+            font-size: 1.5rem;
+            color: #2C3E50;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .volume-subtitle {
+            font-size: 1.1rem;
+            color: #7F8C8D;
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+
+        .volume-description {
+            font-size: 1rem;
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .volume-info {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 25px;
+            font-size: 0.95rem;
+            color: #95A5A6;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .read-volume-btn {
+            display: inline-block;
+            padding: 15px 30px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            width: 100%;
+            font-size: 1.1rem;
+        }
+
+        .read-volume-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: rgba(44, 62, 80, 0.2);
+            border-radius: 20px;
+            color: #2C3E50;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .series-title {
+                font-size: 2.5rem;
+                letter-spacing: 2px;
+            }
+            
+            .volumes-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .series-title {
+                font-size: 2rem;
+                letter-spacing: 1px;
+            }
+            
+            .container {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="series-title">⚔️ SWORD ART ONLINE</h1>
+            <p class="series-subtitle">Thế Giới Game Ảo Đầy Nguy Hiểm</p>
+            <a href="read-novels.html" class="back-btn">← Quay Lại Danh Sách Truyện</a>
+        </header>
+
+        <!-- Series Info -->
+        <section class="series-info">
+            <p class="series-description">
+                Kirito, một game thủ đơn độc, bị mắc kẹt trong thế giới game ảo Sword Art Online. 
+                Để giải thoát mọi người, anh phải vượt qua 100 tầng của Aincrad và đánh bại boss cuối cùng. 
+                Một câu chuyện về tình yêu, tình bạn và sự hy sinh trong thế giới ảo đầy nguy hiểm.
+            </p>
+            <div class="series-stats">
+                <div class="stat-item">
+                    <div class="stat-number">25</div>
+                    <div>Tập</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">4.8</div>
+                    <div>Đánh Giá</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">1.2M</div>
+                    <div>Lượt Xem</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">2</div>
+                    <div>Đã Xuất Bản</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Volumes Section -->
+        <section class="volumes-section">
+            <h2 class="section-title">📚 Các Tập Truyện</h2>
+            <div class="volumes-grid">
+                <div class="volume-card">
+                    <div class="volume-number">TẬP 1</div>
+                    <h3 class="volume-title">Aincrad</h3>
+                    <p class="volume-subtitle">Thế Giới Mới</p>
+                    <p class="volume-description">
+                        Kirito bắt đầu cuộc phiêu lưu trong Sword Art Online. Anh gặp gỡ những người bạn mới, 
+                        học cách tồn tại trong thế giới game ảo, và khám phá những bí mật của Aincrad.
+                    </p>
+                    <div class="volume-info">
+                        <span>📖 1,000 từ</span>
+                        <span>⭐ 4.9/5</span>
+                        <span>👁️ 850K lượt xem</span>
+                        <span>📅 Đã xuất bản</span>
+                    </div>
+                    <a href="sword-art-online-vol1.html" target="_blank" class="read-volume-btn">Đọc Tập 1</a>
+                </div>
+
+                <div class="volume-card">
+                    <div class="volume-number">TẬP 2</div>
+                    <h3 class="volume-title">Cái Chết Thật Sự</h3>
+                    <p class="volume-subtitle">Sự Thật Đáng Sợ</p>
+                    <p class="volume-description">
+                        Kayaba Akihiko tiết lộ sự thật về Sword Art Online. Tất cả người chơi bị mắc kẹt 
+                        và cái chết trong game cũng có nghĩa là cái chết ngoài đời thực.
+                    </p>
+                    <div class="volume-info">
+                        <span>📖 1,000 từ</span>
+                        <span>⭐ 4.8/5</span>
+                        <span>👁️ 720K lượt xem</span>
+                        <span>📅 Đã xuất bản</span>
+                    </div>
+                    <a href="sword-art-online-vol2.html" target="_blank" class="read-volume-btn">Đọc Tập 2</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2024 TRANG WEB TRUYỆN LIGHT NOVEL. Tất cả quyền được bảo lưu.</p>
+            <p>Sword Art Online - Series Light Novel</p>
+        </footer>
+    </div>
+</body>
+</html> 
